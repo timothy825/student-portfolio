@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Infrastructure Planner</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <canvas id="matrix-canvas"></canvas>
+    <div class="grid-overlay"></div>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">🔒 <span>Menu</span></a>
+            <button class="menu-toggle" aria-label="Toggle Navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="planner.html" class="active">Planner</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="section-title"><span>04.</span> Task Scheduler Command Console</h2>
+
+        <section class="stats-grid" style="margin-bottom: 2.5rem;">
+            <div class="stat-card">
+                <span class="stat-value" id="stat-total">0</span>
+                <span class="stat-label">Total Tasks</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-value" id="stat-completed" style="color: var(--electric-green);">0</span>
+                <span class="stat-label">Completed</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-value" id="stat-pending" style="color: var(--cyber-blue);">0</span>
+                <span class="stat-label">Pending</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-value" id="stat-progress">0%</span>
+                <span class="stat-label">Engine Progress</span>
+            </div>
+        </section>
+
+        <div class="planner-layout">
+            <aside class="planner-form-panel">
+                <div class="bio-card">
+                    <h3 style="margin-bottom: 1.25rem;">Deploy Task Matrix</h3>
+                    <form id="task-form">
+                        <div class="form-group">
+                            <label for="task-name">Task Directives Identification</label>
+                            <input type="text" id="task-name" required placeholder="Ex: Finish Term Project">
+                        </div>
+                        <div class="form-group">
+                            <label for="task-priority">Threat Priority Clearance</label>
+                            <select id="task-priority">
+                                <option value="critical">Critical (Red-Level)</option>
+                                <option value="high">High Security</option>
+                                <option value="medium" selected>Medium Threat</option>
+                                <option value="low">Low Impact</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="task-date">Execution Target Deadline</label>
+                            <input type="date" id="task-date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="task-category">Sector Categorization</label>
+                            <select id="task-category">
+                                <option value="Study">Study Operations</option>
+                                <option value="Project">Project Engineering</option>
+                                <option value="Certification">Cert Target Mapping</option>
+                                <option value="Personal">Personal Core Vector</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                            🔒 Initialize Task Node
+                        </button>
+                    </form>
+                </div>
+
+                <div class="streak-box">
+                    <h3>Terminal Firewall Streak</h3>
+                    <div class="streak-counter" id="streak-disp">0</div>
+                    <p style="font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 1rem;">Consecutive Active Academic Days</p>
+                    <button id="btn-streak-boost" class="btn btn-secondary" style="padding: 0.4rem 1rem; font-size: 0.8rem; width: 100%; justify-content: center;">
+                        🔥 Signal Daily Activity Trace
+                    </button>
+                </div>
+            </aside>
+
+            <section class="tasks-panel">
+                <div class="task-list-header">
+                    <h3>Active Scheduler Queue</h3>
+                </div>
+                <div class="task-items-wrapper" id="task-queue-target">
+                    <!-- Dynamic Element Output Layer -->
+                </div>
+            </section>
+        </div>
+
+        <div class="goals-notes-grid">
+            <div class="bio-card">
+                <h3>Semester Operation Milestones</h3>
+                <ul class="goals-list" style="margin-top: 1rem;">
+                    <li>🎯 Complete COS106 structural web project</li>
+                    <li>🎯 Learn comprehensive pipeline Python modules</li>
+                    <li>🎯 Practice specialized weekly CTF vectors</li>
+                    <li>🎯 Analyze Web Application Hacker's Handbook</li>
+                    <li>🎯 Assemble local automation software toolkit</li>
+                    <li>🎯 Network with local security operations agents</li>
+                </ul>
+            </div>
+            
+            <div class="bio-card" style="display:flex; flex-direction:column;">
+                <h3>Encrypted Scratchpad Storage</h3>
+                <p style="font-size:0.8rem; color:var(--text-secondary); margin: 0.25rem 0 1rem;">Data persists securely locally</p>
+                <textarea id="scratch-area" style="flex:1; width:100%; min-height: 120px; background:var(--dark-matrix); border:1px solid var(--glass-border); color:var(--text-primary); border-radius:6px; padding:0.75rem; outline:none; resize:none;" placeholder="Store configuration flags, operational values, or task links..."></textarea>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="ascii-box">
+ ___ _  _______ 
+|_ _| |/ /  _  \
+ | || ' /| |_) |
+ | || . \|  _  {
+|___|_|\_\_| \_\
+            </div>
+            <p class="footer-copy">&copy; 2026 Isaac Timothy. COS 106 Lab Portfolio.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/matrix.js"></script>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/planner.js"></script>
+</body>
+</html>

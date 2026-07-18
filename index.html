@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isaac Timothy | Cyber Portfolio</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <canvas id="matrix-canvas"></canvas>
+    <div class="grid-overlay"></div>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">🔒 <span>Menu</span></a>
+            <button class="menu-toggle" aria-label="Toggle Navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="planner.html">Planner</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="profile-container">
+                <img src="img/profile.jpeg" alt="Isaac Timothy" class="profile-pic">
+                <div class="scan-line"></div>
+            </div>
+            <h1>Welcome to My Cyber Portfolio</h1>
+            <div class="typing-container">
+                <span id="typed-text"></span><span class="cursor">|</span>
+            </div>
+            <p class="hero-bio">
+               I am Isaac Timothy, a First-year Cybersecurity student at Miva Open University. Passionate about protecting digital assets and building secure systems.
+            </p>
+            <div class="cta-group">
+                <a href="projects.html" class="btn btn-primary">View Projects</a>
+                <a href="contact.html" class="btn btn-secondary">Contact Me</a>
+            </div>
+        </section>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-icon">🎓</span>
+                <span class="stat-value" data-target="5">0</span>
+                <span class="stat-label">Certifications</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-icon">💻</span>
+                <span class="stat-value" data-target="8">0</span>
+                <span class="stat-label">Skills</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-icon">🛡️</span>
+                <span class="stat-value" data-target="4">0</span>
+                <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-icon">⚡</span>
+                <span class="stat-value" data-target="12">0</span>
+                <span class="stat-label">Security Tools</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-icon">🎯</span>
+                <span class="stat-value" data-target="6">0</span>
+                <span class="stat-label">Goals</span>
+            </div>
+        </section>
+
+
+        <section class="audio-box">
+            <h2 class="section-title"><span>02.</span> Operational Audio Intercept</h2>
+            <p style="color: var(--text-secondary); margin-bottom: 1rem;">Listen to the project briefing overview:</p>
+            <div class="audio-player-wrapper">
+                <audio controls>
+                    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+                    Your terminal browser does not support the audio playback component element.
+                </audio>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="ascii-box">
+ ___ _  _______ 
+|_ _| |/ /  _  \
+ | || ' /| |_) |
+ | || . \|  _  {
+|___|_|\_\_| \_\
+            </div>
+            <p class="footer-copy">&copy; 2026 Isaac Timothy. COS 106 Lab Portfolio.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/matrix.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>

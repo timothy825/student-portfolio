@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Projects Portfolio</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <canvas id="matrix-canvas"></canvas>
+    <div class="grid-overlay"></div>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">🔒 <span>Menu</span></a>
+            <button class="menu-toggle" aria-label="Toggle Navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="planner.html">Planner</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="section-title"><span>03.</span> Security Engineering Repository</h2>
+        
+        <div class="filter-search-bar">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Repos</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+                <button class="filter-btn" data-filter="in-progress">In Progress</button>
+                <button class="filter-btn" data-filter="planning">Planning</button>
+            </div>
+            <div class="search-box">
+                <input type="text" id="project-search" placeholder="Search target system modules...">
+            </div>
+        </div>
+
+        <!-- CSS Grid Deployment Strategy -->
+        <div class="projects-grid" id="projects-container">
+            <!-- Programmatically driven content injection via JavaScript -->
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="ascii-box">
+ ___ _  _______ 
+|_ _| |/ /  _  \
+ | || ' /| |_) |
+ | || . \|  _  {
+|___|_|\_\_| \_\
+            </div>
+            <p class="footer-copy">&copy; 2026 Isaac Timothy. COS 106 Lab Portfolio.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/matrix.js"></script>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/projects.js"></script>
+</body>
+</html>

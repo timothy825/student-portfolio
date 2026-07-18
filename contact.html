@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Communications Portal</title>
+    <!-- Vector Icons Library Connection Layer -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <canvas id="matrix-canvas"></canvas>
+    <div class="grid-overlay"></div>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">🔒 <span>Menu</span></a>
+            <button class="menu-toggle" aria-label="Toggle Navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="planner.html">Planner</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2 class="section-title"><span>05.</span> Signal Broadcast Station</h2>
+        
+        <div class="contact-layout">
+            <section class="info-cards-stack">
+                <div class="info-element-card">
+                    <div class="info-element-icon"><i class="fas fa-envelope"></i></div>
+                    <div class="info-element-details">
+                        <h4>Secure Email</h4>
+                        <a href="mailto:i.timothy8293@miva.edu.ng">i.timothy8293@miva.edu.ng</a>
+                    </div>
+                </div>
+
+                <div class="info-element-card">
+                    <div class="info-element-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="info-element-details">
+                        <h4>Operational Base</h4>
+                        <p>Nigeria</p>
+                    </div>
+                </div>
+
+                <div class="bio-card" style="text-align: center; padding: 1.5rem;">
+                    <h3>Public Social Matrices</h3>
+                    <div class="social-glow-row">
+                        <a href="#" target="_blank" class="social-icon-btn" aria-label="GitHub Target Interface"><i class="fab fa-github"></i></a>
+                        <a href="#" target="_blank" class="social-icon-btn" aria-label="LinkedIn Terminal Interface"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" target="_blank" class="social-icon-btn" aria-label="Twitter Broadcast Vector"><i class="fab fa-x-twitter"></i></a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="contact-form-wrapper">
+                <h3 style="margin-bottom: 1.5rem;">Contact Me</h3>
+                <form id="secure-contact-form" novalidate>
+                    <div class="form-group validated">
+                        <label for="contact-name">Full Name Identifier</label>
+                        <input type="text" id="contact-name" placeholder="Ex: John Doe">
+                        <div class="field-error-msg" id="err-name">Identity token cannot be blank.</div>
+                    </div>
+
+                    <div class="form-group validated">
+                        <label for="contact-email">Secure Destination Email Address</label>
+                        <input type="email" id="contact-email" placeholder="agent@domain.com">
+                        <div class="field-error-msg" id="err-email">Provide a syntactically correct email structural reference.</div>
+                    </div>
+
+                    <div class="form-group validated">
+                        <label for="contact-phone">Signal Phone Number Vector (Digits Only)</label>
+                        <input type="text" id="contact-phone" placeholder="Ex: 08012345678">
+                        <div class="field-error-msg" id="err-phone">Must contain numerical sequence strings only.</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact-subject">Transmission Subject Frame (Optional)</label>
+                        <input type="text" id="contact-subject" placeholder="Ex: Security Audit Request Request">
+                    </div>
+
+                    <div class="form-group validated">
+                        <label for="contact-msg">Encrypted Payload Message</label>
+                        <textarea id="contact-msg" rows="5" placeholder="Type your core intelligence message array here..."></textarea>
+                        <div class="field-error-msg" id="err-msg">Operational communication payload requires content data.</div>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; gap: 0.75rem;">
+                        <i class="fas fa-shield-alt"></i> Transmit Data Packet
+                    </button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="ascii-box">
+ ___ _  _______ 
+|_ _| |/ /  _  \
+ | || ' /| |_) |
+ | || . \|  _  {
+|___|_|\_\_| \_\
+            </div>
+            <p class="footer-copy">&copy; 2026 Isaac Timothy. COS 106 Lab Portfolio.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/matrix.js"></script>
+    <script src="scripts/main.js"></script>
+    <script src="scripts/contact.js"></script>
+</body>
+</html>
